@@ -17,7 +17,7 @@ You can use HEAD, GET, POST, PUT, PATCH or OPTIONS.
 
 ## NOTE: HEAD is just like GET, but has no body, only headers. OPTIONS has no body, and only response codes 200 and 204 are allowed.
 
-You should also learn the [request](idk) and [response](idk) classes.
+You should also learn the [request](https://github.com/JijaProGamer/http-server/wiki/Request-class) and [response](https://github.com/JijaProGamer/http-server/wiki/Response-class) classes.
 
 ```js
 server.get("/", (req, res) => {
