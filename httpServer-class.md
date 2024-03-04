@@ -72,3 +72,5 @@ server.head("/video/*", (req, res) => {
     fs.createReadStream(videoFilePath).pipe(res.stream);
 })
 ```
+
+To read about middleware, check [this](https://github.com/JijaProGamer/http-server/wiki/Middleware).
